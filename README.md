@@ -1,10 +1,16 @@
 # atlas-134-prescient-vst
 
-True Linear Predictive Coding (LPC) vocoder with Levinson-Durbin recursion & formant shifting
+**Linear predictor** · Resynthesize speech through an LPC vocoder.
+
+![Atlas 134 Linear predictor CLAP editor with Order, Voicing, Shift and Breath controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [BLCK-B/Prescient-VST](https://github.com/BLCK-B/Prescient-VST) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — True Linear Predictive Coding (LPC) vocoder with Levinson-Durbin recursion & formant shifting
 
 ## Download (Linux & macOS CLAP)
 
