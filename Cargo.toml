@@ -1,6 +1,6 @@
 [package]
 name = "atlas-134-prescient-vst"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "True Linear Predictive Coding (LPC) vocoder with Levinson-Durbin recursion & formant shifting"
